@@ -1,49 +1,63 @@
-# FormatFactory - Fast Batch Media Converter for Desktop
+<p align="center"><img src="screenshots/banner.png" alt="FormatFactory, a video, audio and image converter"></p>
+
+# FormatFactory: video, audio and image converter for Linux
+
+FormatFactory converts video, sound and pictures on the Linux desktop. Drop files or a whole folder, choose what
+they should become, and press Convert. Every choice stands beside your files, and the small jobs around them
+(trim, join, compress, GIF, subtitles and many more) have a page of their own.
 
 <p align="center">
-  <img width="200" height="200" src="https://github.com/keshavbhatt/formatfactory-packaging/blob/main/icons/icon-256.png?raw=true">
+  <a href="https://snapcraft.io/formatfactory"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://flathub.org/apps/com.ktechpit.formatfactory"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
 </p>
 
-FormatFactory is a fast desktop media converter that wraps FFmpeg with a clean
-batch workflow for video, audio, and image files.
+<!-- screenshots:lead:begin -->
+![Convert video, sound and pictures](screenshots/store/01-convert.png)
 
-## Features
+<p align="center">Every file and every choice in one window: format, quality or size, and where it goes.</p>
+<!-- screenshots:lead:end -->
 
-- Batch conversion queue with live progress, ETA, and estimated output size
-- Ready-to-use presets for common devices, sites, and workflows
-- Custom conversion profile builder (codecs, bitrate, resolution, and more)
-- Hardware-accelerated (GPU) encoding for faster conversions
-- Automatic GPU-assisted decoding where supported, with safe software fallback
-- Metadata, tag, and cover-art editing
-- Media inspection with detailed format information
-- Drag-and-drop file adding
-- Dark and light themes (follows the system theme)
+## Install
 
-## Screenshots
-
-![FormatFactory home screen](https://github.com/keshavbhatt/formatfactory-packaging/blob/main/screenshots/01-home.png?raw=true)
-![Preset selection](https://github.com/keshavbhatt/formatfactory-packaging/blob/main/screenshots/02-presets.png?raw=true)
-![Batch conversion queue](https://github.com/keshavbhatt/formatfactory-packaging/blob/main/screenshots/03-queue.png?raw=true)
-![Metadata editor](https://github.com/keshavbhatt/formatfactory-packaging/blob/main/screenshots/04-metadata-editor.png?raw=true)
-
-## Install via Snap
-
-```bash
-snap install formatfactory
+```sh
+sudo snap install formatfactory
 ```
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-black.svg)](https://snapcraft.io/formatfactory)
+or
 
-## Install via Flathub
-
-```bash
+```sh
 flatpak install flathub com.ktechpit.formatfactory
 ```
 
-[![Download on Flathub](https://flathub.org/api/badge?locale=en)](https://flathub.org/en/apps/com.ktechpit.formatfactory)
+Start it from the applications menu, or run `formatfactory`. To convert files on a USB drive with the snap, allow it
+once: `sudo snap connect formatfactory:removable-media`.
 
-## Requirements
+## Features
 
-FormatFactory uses the system `ffmpeg` and `ffprobe` binaries. The Snap and
-Flatpak builds bundle them; for a source build install them from your distro and
-ensure they are on `PATH` (or set their paths in **Settings → Tools**).
+- **Video converter:** MP4, MKV, WebM, MOV, AVI and more, in H.264, H.265, AV1 and VP9, with more than 120 ready presets
+  for phones, TVs, consoles and websites.
+- **Audio converter:** MP3, M4A, FLAC, WAV, OGG, Opus and more, also straight from a video.
+- **Image converter:** JPEG, PNG, WebP, AVIF, TIFF, and HEIC photos from phones, with their date and place.
+- **Make files smaller:** by quality or to a size you name, and see 10 seconds of the result first.
+- **Edit:** trim, crop, rotate, speed, light and colour, sound, subtitles, logo.
+- **Tools:** join, split, GIF, skip the silences, steady, blur an area, side by side, slideshow, contact sheet, clean up
+  the sound, check files, remove private details.
+- **Many files at once:** whole folders, with the time left, pause and resume.
+- **Yours alone:** files stay on your computer, and originals are never replaced.
+
+<!-- screenshots:begin -->
+| | |
+|---|---|
+| ![A tool for every small job](screenshots/store/02-tools.png)<br>Tools for one job at a time, with only the choices each one needs. | ![Trim with the picture in view](screenshots/store/03-trim.png)<br>Trim exactly to the frame, or at the nearest clean point without any loss. |
+| ![Cut the pauses out of any video](screenshots/store/04-silences.png)<br>Skip the silences: pauses are found, and cut out or played faster. | ![See what each file became](screenshots/store/05-finished.png)<br>The results, each with its old and its new size. |
+| ![Light and colour, before and after](screenshots/store/06-light.png)<br>Light and colour in the editor, here in the light theme. | |
+<!-- screenshots:end -->
+
+## Help
+
+Questions and problems: [issues](https://github.com/keshavbhatt/formatfactory-packaging/issues) or the
+[contact page](https://ktechpit.com/USS/public/contact.php). What changed: [CHANGELOG](CHANGELOG.md).
+
+## Licence
+
+FormatFactory is proprietary software, see [LICENSE](LICENSE).
