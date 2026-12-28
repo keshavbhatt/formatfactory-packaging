@@ -13,6 +13,7 @@ Your files, their format and every choice, side by side.
 - Your list comes back at the next start, and Finished remembers what you made.
 - Photos of phones (HEIC) open and convert the right way up, with their date and place.
 - HDR videos keep their colours on ordinary screens.
+- German, French, Italian and Brazilian Portuguese, next to English.
 
 ### Changed
 
