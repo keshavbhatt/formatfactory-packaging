@@ -9,6 +9,7 @@ they should become, and press Convert. Every choice stands beside your files, an
 <p align="center">
   <a href="https://snapcraft.io/formatfactory"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
   <a href="https://flathub.org/apps/com.ktechpit.formatfactory"><img src="screenshots/badges/flathub.png" alt="Get it on Flathub" height="56"></a>
+  <a href="https://github.com/keshavbhatt/formatfactory-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -31,6 +32,19 @@ flatpak install flathub com.ktechpit.formatfactory
 
 Start it from the applications menu, or run `formatfactory`. To convert files on a USB drive with the snap, allow it
 once: `sudo snap connect formatfactory:removable-media`.
+
+### AppImage
+
+For a distribution without snap or Flatpak, download `formatfactory-<version>-x86_64.AppImage` from the
+[latest release](https://github.com/keshavbhatt/formatfactory-packaging/releases/latest), then:
+
+```sh
+chmod +x formatfactory-*-x86_64.AppImage
+./formatfactory-*-x86_64.AppImage
+```
+
+It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update itself: download the
+new file when a release appears.
 
 ## Features
 
