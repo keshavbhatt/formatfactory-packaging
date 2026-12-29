@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-29
 
 Your files, their format and every choice, side by side.
 
