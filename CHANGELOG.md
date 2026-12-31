@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.0.1] - 2026-12-31
+
+The editor plays as you expect, and on Flathub you choose where your files go.
+
+### Changed
+
+- **Where files go, on Flathub:** the first Convert asks for a folder and remembers it. If the folder cannot be reached any more, Convert asks for another.
+
+### Fixed
+
+- **Space in the editor** plays and pauses, and no longer goes back to the list.
+- **The first play in the editor** begins at the marker, not at the start of the file.
+- **More apps from Ktechpit** show their own icons.
+
 ## [2.0.0] - 2026-12-29
 
 Your files, their format and every choice, side by side.
